@@ -6,8 +6,9 @@ Solid.AspNetCore.Extensions.Wcf is library that enables you to host a WCF servic
 ## Installation
 
 ### Install from Nuget package manager
-
-    PM> Install-Package Solid.AspNetCore.Extensions.Wcf
+```powershell
+PM> Install-Package Solid.AspNetCore.Extensions.Wcf
+```
 
 ### Install from .Net CLI
 
